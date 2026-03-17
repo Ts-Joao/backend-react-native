@@ -1,0 +1,27 @@
+info:
+  name: Post User
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:4000/user
+  headers:
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "name": "Renan",
+        "email": "renancavichi@gmail.com",
+        "password": "123123",
+        "avatar": "https://github.com/renancavichi.png"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
